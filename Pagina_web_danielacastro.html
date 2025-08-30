@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+    <title>Pagina webDaniela Castro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" >
+    <script src="main.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      #margen {
+        display: flex;
+        flex-direction: column;
+      }
+      #perfil {
+        background-color: #333333;
+        width: 100vw;
+        height: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 100px;
+        text-decoration: none;
+      }
+      .links {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+      #perfil a {
+        color: white;
+        font-size: 25px;
+        text-decoration: none;
+        gap: 60px;
+        margin-left: 30px;
+      }
+      #perfil a:hover {
+        color: rgb(224, 154, 194);
+      }
+      #cerrar_sesion {
+        background-color: palevioletred;
+        border-radius: 5%;
+        border-color: white;
+        color: white;
+        height: 45px;
+        width: 160px;
+        cursor: pointer;
+      }
+      #cerrar_sesion:hover {
+        background-color: rgb(83, 16, 39);
+      }
+
+      #derecha {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+        margin-right: 40px;
+      }
+      #parte1 {
+        display: flex;
+        justify-content: space-between;
+        margin: 30px;
+      }
+      #tarjeta_de_presentacion {
+        display: flex;
+        flex-direction: column;
+      }
+      #tarjeta1 {
+        background-color: rgb(208, 103, 161);
+        height: 85px;
+        width: 800px;
+        margin-top: 10px;
+        border-top-right-radius: 20px;
+        border-top-left-radius: 20px;
+      }
+      #tarjeta2 {
+        gap: 15px;
+        height: 400px;
+        width: 800px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        box-shadow: 0rem 0.2rem 0.2rem #8888;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+      }
+
+      .daniela {
+        height: 200px;
+        width: 200px;
+        margin: 50px;
+        position: relative;
+        border-radius: 50%;
+        border: 10px solid white;
+      }
+      h2 {
+        position: relative;
+        margin-left: 30px;
+        font-size: 40px;
+      }
+      p {
+        position: relative;
+
+        font-size: 20px;
+        margin-left: 30px;
+      }
+      #editar {
+        margin-left: 30px;
+        height: 30px;
+        width: 80px;
+        margin-bottom: 20px;
+        background-color: #ffffff;
+        color: rgb(134, 38, 70);
+        border: none;
+        font-size: 15px;
+      }
+      #editar:hover {
+        color: palevioletred;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      #educacion {
+        height: 140px;
+        box-shadow: 0rem 0.2rem 0.2rem #8888;
+        position: relative;
+        border-radius: 20px;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      h3 {
+        margin-left: 30px;
+        font-size: 30px;
+      }
+      #parte2 {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      #solicitudes {
+        display: flex;
+        flex-direction: column;
+        height: 250px;
+        width: 600px;
+        margin-top: 0px;
+        gap: 10px;
+        border-radius: 20px;
+        border: 1px solid rgb(218, 211, 211);
+        box-shadow: 0rem 0.2rem 0.2rem #8888;
+      }
+
+      #conexiones {
+        height: 400px;
+        width: 600px;
+        border-radius: 20px;
+        border: 1px solid rgb(218, 211, 211);
+        box-shadow: 0rem 0.2rem 0.2rem #8888;
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+      }
+      .caja {
+        display: flex;
+        position: relative;
+        align-items: center;
+        height: 0px;
+        gap: 30px;
+        margin-left: 50px;
+        margin-top: 70px;
+      }
+      .imagen_solicitudes {
+        height: 60px;
+        width: 60px;
+        border-radius: 10%;
+        border: 4px solid palevioletred;
+      }
+      .btn_aceptar {
+        width: 40px;
+        height: 40px;
+        position: relative;
+        background-color: white;
+        border-radius: 50%;
+        border: 01px solid palevioletred;
+        color: palevioletred;
+        font-size: 25px;
+        cursor: pointer;
+      }
+      .btn_aceptar:hover {
+        border: 01px solid rgb(117, 7, 44);
+        color: rgb(117, 7, 44);
+      }
+      .btn_rechazar {
+        width: 40px;
+        height: 40px;
+        position: relative;
+        background-color: white;
+        border-radius: 50%;
+        border: 01px solid palevioletred;
+        color: palevioletred;
+        font-size: 25px;
+        cursor: pointer;
+      }
+      .btn_rechazar:hover {
+        border: 01px solid rgb(117, 7, 44);
+        color: rgb(117, 7, 44);
+      }
+      h5 {
+        font-size: 25px;
+        position: relative;
+        margin-top: 20px;
+        text-align: center;
+      }
+      .imagen_conexiones {
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="margen">
+      <div id="perfil">
+        <a href="#">Perfil</a>
+        <div id="derecha">
+          <ul class="links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Mi perfil </a></li>
+            <li><a href="#">Encontrar concexiones</a></li>
+          </ul>
+          <button id="cerrar_sesion">Cerrar Sesion</button>
+        </div>
+      </div>
+      <div id="parte1">
+        <div id="tarjeta_de_presentacion">
+          <div id="tarjeta1">
+            <img src="img/imagen.jpg" alt="Daniela" class="daniela" >
+          </div>
+          <div id="tarjeta2">
+            <h2>Daniela Castro Osorio</h2>
+            <p>Bogota, colombia</p>
+            <p>
+              estudiante de programacion frontend Tecnologo Gestion<br >
+              bancaria y entidades financieras estudiante Ingles y Frances.
+            </p>
+            <button id="editar">Editar Perfil</button>
+          </div>
+          <div id="educacion">
+            <h3>Educacion</h3>
+            <p>Forge-bootcamp de desarrollo frontend</p>
+            <p>2025 - En curso</p>
+            <p>Formación en idiomas: Inglés y Francés (en curso)</p>
+          </div>
+        </div>
+        <div id="parte2">
+          <div id="solicitudes">
+            <h5>Solicitud De Conexiones (2)</h5>
+            <div class="caja">
+              <img
+                src="img/alberto.png"
+                alt="alberto"
+                class="imagen_solicitudes"
+              >
+              <p>Alberto Fernández</p>
+              <button class="btn_aceptar">✔</button>
+              <button class="btn_rechazar">✘</button>
+            </div>
+            <div class="caja">
+              <img
+                src="img/esther.png"
+                alt="esther"
+                class="imagen_solicitudes"
+              >
+              <p>Esther Herrera</p>
+              <button class="btn_aceptar">✔</button>
+              <button class="btn_rechazar">✘</button>
+            </div>
+          </div>
+          <div id="conexiones">
+            <h5>Tus Conexiones (500+)</h5>
+            <div class="caja">
+              <img
+                src="img/christian.png"
+                alt="christian"
+                class="imagen_conexiones"
+              >
+              <p>Christian Rodriguez</p>
+            </div>
+            <div class="caja">
+              <img
+                src="img/carlos.png"
+                alt="carlos"
+                class="imagen_conexiones"
+              >
+              <p>Carlos Ramirez</p>
+            </div>
+            <div class="caja">
+              <img src="img/edgar.png" alt="edgar" class="imagen_conexiones" >
+              <p>Edgar Alejandro</p>
+            </div>
+            <div class="caja">
+              <img
+                src="img/shopia.png"
+                alt="shopia"
+                class="imagen_conexiones"
+              >
+              <p>shopia castillo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
